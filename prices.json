@@ -22,7 +22,7 @@
    "label": "فول معبأ",
    "price": 62.73,
    "relay": "المصري اليوم",
-   "status": "confirmed",
+   "status": "disputed",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   },
   "flour": {
@@ -67,7 +67,7 @@
    "label": "أرز معبأ",
    "price": 35.01,
    "relay": "المصري اليوم",
-   "status": "confirmed",
+   "status": "disputed",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   },
   "sugar": {
@@ -84,5 +84,5 @@
   }
  },
  "schema": 1,
- "source": "متوسط منشور • بوابة مجلس الوزراء عن طريق المصري اليوم ومصراوي"
+ "source": "متوسط منشور في الصحافة عن أسعار السوق (المصري اليوم ومصراوي)"
 }
