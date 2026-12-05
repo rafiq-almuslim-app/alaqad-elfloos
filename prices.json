@@ -1,0 +1,52 @@
+{
+ "estimates": {
+  "week": "2026-12-05"
+ },
+ "generated": "2026-12-05T18:45:41Z",
+ "official": {
+  "egg": {
+   "date": "2026-12-05",
+   "label": "بيض (كرتونة ÷ 30)",
+   "price": 3.94,
+   "url": "https://www.almasryalyoum.com/news/details/4429015"
+  },
+  "fava": {
+   "date": "2026-12-05",
+   "label": "فول معبأ",
+   "price": 62.73,
+   "url": "https://www.almasryalyoum.com/news/details/4429015"
+  },
+  "flour": {
+   "date": "2026-12-05",
+   "label": "دقيق معبأ",
+   "price": 27.69,
+   "url": "https://www.almasryalyoum.com/news/details/4429015"
+  },
+  "oil": {
+   "date": "2026-12-05",
+   "label": "زيت عباد الشمس",
+   "price": 109.41,
+   "url": "https://www.almasryalyoum.com/news/details/4429015"
+  },
+  "pasta": {
+   "date": "2026-12-05",
+   "label": "مكرونة سائبة",
+   "price": 27.77,
+   "url": "https://www.almasryalyoum.com/news/details/4429015"
+  },
+  "rice": {
+   "date": "2026-12-05",
+   "label": "أرز معبأ",
+   "price": 35.01,
+   "url": "https://www.almasryalyoum.com/news/details/4429015"
+  },
+  "sugar": {
+   "date": "2026-12-05",
+   "label": "سكر معبأ",
+   "price": 35.6,
+   "url": "https://www.almasryalyoum.com/news/details/4429015"
+  }
+ },
+ "schema": 1,
+ "source": "بوابة مجلس الوزراء - متوسطات أسعار السلع الأساسية (منقولة من المصري اليوم)"
+}
