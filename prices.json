@@ -1,52 +1,88 @@
 {
  "estimates": {
-  "week": "2026-12-05"
+  "week": "2026-12-06"
  },
  "generated": "2026-12-05T18:51:40Z",
  "official": {
   "egg": {
+   "conflict": null,
    "date": "2026-12-05",
-   "label": "بيض (كرتونة ÷ 30)",
+   "label": "بيض، كرتونة 30 بيضة",
    "price": 3.94,
+   "relay": "المصري اليوم",
+   "status": "single_source",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   },
   "fava": {
+   "conflict": {
+    "price": 63.28,
+    "relay": "مصراوي"
+   },
    "date": "2026-12-05",
    "label": "فول معبأ",
    "price": 62.73,
+   "relay": "المصري اليوم",
+   "status": "confirmed",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   },
   "flour": {
+   "conflict": {
+    "price": 29.86,
+    "relay": "مصراوي"
+   },
    "date": "2026-12-05",
    "label": "دقيق معبأ",
    "price": 27.69,
+   "relay": "المصري اليوم",
+   "status": "disputed",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   },
   "oil": {
+   "conflict": {
+    "price": 104.58,
+    "relay": "مصراوي"
+   },
    "date": "2026-12-05",
-   "label": "زيت عباد الشمس",
+   "label": "زيت عباد الشمس (أصناف متنوعة)",
    "price": 109.41,
+   "relay": "المصري اليوم",
+   "status": "disputed",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   },
   "pasta": {
+   "conflict": null,
    "date": "2026-12-05",
    "label": "مكرونة سائبة",
    "price": 27.77,
+   "relay": "المصري اليوم",
+   "status": "single_source",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   },
   "rice": {
+   "conflict": {
+    "price": 34.95,
+    "relay": "مصراوي"
+   },
    "date": "2026-12-05",
    "label": "أرز معبأ",
    "price": 35.01,
+   "relay": "المصري اليوم",
+   "status": "confirmed",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   },
   "sugar": {
+   "conflict": {
+    "price": 36.77,
+    "relay": "مصراوي"
+   },
    "date": "2026-12-05",
    "label": "سكر معبأ",
    "price": 35.6,
+   "relay": "المصري اليوم",
+   "status": "disputed",
    "url": "https://www.almasryalyoum.com/news/details/4429015"
   }
  },
  "schema": 1,
- "source": "بوابة مجلس الوزراء - متوسطات أسعار السلع الأساسية (منقولة من المصري اليوم)"
+ "source": "متوسط منشور • بوابة مجلس الوزراء عن طريق المصري اليوم ومصراوي"
 }
