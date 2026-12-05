@@ -7,7 +7,7 @@ Rules:
 - The portal's own table is not reachable (its site fails its own certificate check and its
   price API returns server errors), so every figure here is a relayed average, never "official".
 - An item is marked "confirmed" only when both relays agree on the same item, on the same day,
-  within max(2%, 0.50 EGP). Otherwise "disputed" (both values kept) or "single_source".
+  with the exact same figure (any difference makes it disputed). Otherwise "disputed" (both values kept) or "single_source".
 """
 import re, json, html, sys, datetime, urllib.request, urllib.parse
 
@@ -43,7 +43,7 @@ MPAT = {
 }
 PRIMARY = 'المصري اليوم'
 SECOND = 'مصراوي'
-SOURCE = 'متوسط منشور • بوابة مجلس الوزراء عن طريق المصري اليوم ومصراوي'
+SOURCE = 'متوسط منشور في الصحافة عن أسعار السوق (المصري اليوم ومصراوي)'
 
 
 def get(u, data=None, h=None):
@@ -176,7 +176,7 @@ def main():
         status, conflict = 'single_source', None
         if k in SHARED and k in vals2:
             v2 = vals2[k]
-            if abs(v - v2) <= max(0.02 * max(v, v2), 0.5):
+            if round(v, 2) == round(v2, 2):
                 status = 'confirmed'
             else:
                 status = 'disputed'
@@ -185,7 +185,7 @@ def main():
             status = 'single_source'
         entry = {
             'price': v, 'date': d1.isoformat(), 'label': LABEL[k], 'url': url1,
-            'relay': PRIMARY, 'status': status, 'conflict': conflict,
+            'relay': (PRIMARY + ' و' + SECOND) if status == 'confirmed' else PRIMARY, 'status': status, 'conflict': conflict,
         }
         # v1.3 renders the claim from "status": confirmed -> «متوسط منشور»,
         # disputed/single_source -> «غير مؤكد • حط سعرك» with the weekly estimate as the number.
