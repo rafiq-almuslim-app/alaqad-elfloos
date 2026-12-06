@@ -51,6 +51,10 @@ def get(u, data=None, h=None):
     return urllib.request.urlopen(r, timeout=40).read().decode('utf8', 'ignore')
 
 
+DAY = {'الاثنين': 0, 'الإثنين': 0, 'الثلاثاء': 1, 'الأربعاء': 2, 'الخميس': 3,
+       'الجمعة': 4, 'السبت': 5, 'الأحد': 6}
+
+
 def title_date(t):
     m = re.search(r'(\d{1,2})\s+(\S+)\s+(20\d\d)', t)
     if not m or m.group(2) not in MON:
@@ -59,6 +63,31 @@ def title_date(t):
         return datetime.date(int(m.group(3)), MON[m.group(2)], int(m.group(1)))
     except ValueError:
         return None
+
+
+def rss_date(s):
+    for f in ('%a, %d %b %Y %H:%M:%S %Z', '%a, %d %b %Y %H:%M:%S'):
+        try:
+            return datetime.datetime.strptime(s.strip(), f).date()
+        except Exception:
+            pass
+    return None
+
+
+def item_date(t, pub, today):
+    """The day an article is about. Numeric date in the title wins; then a weekday name
+    in the title ("اليوم السبت" = that day's prices), kept only when the feed's own
+    publication date agrees within a day; otherwise the feed's publication date."""
+    d = title_date(t)
+    if d:
+        return d
+    for name, wd in DAY.items():
+        if name in t:
+            d = today - datetime.timedelta(days=(today.weekday() - wd) % 7)
+            if pub and abs((pub - d).days) > 1:
+                d = pub
+            return d
+    return pub
 
 
 def gdecode(link):
@@ -73,20 +102,26 @@ def gdecode(link):
     return json.loads(json.loads(r.split('\n\n')[1])[0][2])[1]
 
 
-def candidates(domain, must, forbid=()):
+def candidates(domain, must, forbid=(), today=None):
+    today = today or datetime.datetime.utcnow().date()
     q = 'سعر الأرز والسلع الأساسية اليوم site:%s when:4d' % domain
     rss = get('https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': q, 'hl': 'ar', 'gl': 'EG', 'ceid': 'EG:ar'}))
     out = []
-    for t, l in re.findall(r'<item>.*?<title>(.*?)</title>.*?<link>(.*?)</link>', rss, re.S):
-        t = html.unescape(t)
-        d = title_date(t)
+    for blk in re.findall(r'<item>.*?</item>', rss, re.S):
+        mt = re.search(r'<title>(.*?)</title>', blk, re.S)
+        ml = re.search(r'<link>(.*?)</link>', blk, re.S)
+        mp = re.search(r'<pubDate>(.*?)</pubDate>', blk, re.S)
+        if not (mt and ml):
+            continue
+        t = html.unescape(mt.group(1))
+        d = item_date(t, rss_date(mp.group(1)) if mp else None, today)
         if not d:
             continue
         if not all(w in t for w in must):
             continue
         if any(w in t for w in forbid):
             continue
-        out.append((d, t, html.unescape(l)))
+        out.append((d, t, html.unescape(ml.group(1))))
     return sorted(out, reverse=True)
 
 
@@ -142,7 +177,7 @@ def main():
         cur = {'schema': 1, 'estimates': {'week': ''}, 'official': {}}
     today = datetime.datetime.utcnow().date()
 
-    d1, url1 = fresh(candidates('almasryalyoum.com', ('السلع الأساسية', 'الأرز'), ('الشرقية', 'طن')), today)
+    d1, url1 = fresh(candidates('almasryalyoum.com', ('السلع الأساسية', 'الأرز'), ('الشرقية', 'طن'), today), today)
     if not d1:
         print('NO FRESH PRIMARY ARTICLE; prices.json left untouched')
         sys.exit(1)
@@ -153,7 +188,7 @@ def main():
 
     d2, url2, vals2 = None, None, {}
     try:
-        d2, url2 = fresh(candidates('masrawy.com', ('السلع الأساسية',)), today)
+        d2, url2 = fresh(candidates('masrawy.com', ('السلع الأساسية',), today=today), today)
         if d2 and d2 == d1:
             vals2 = parse_second(url2)
         else:
