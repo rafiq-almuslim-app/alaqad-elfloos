@@ -1,71 +1,71 @@
 {
  "estimates": {
-  "week": "2026-12-14"
+  "week": "2026-12-16"
  },
- "generated": "2026-12-14T13:20:47Z",
+ "generated": "2026-12-16T05:50:08Z",
  "official": {
   "egg": {
    "conflict": null,
-   "date": "2026-12-13",
+   "date": "2026-12-16",
    "label": "بيض، كرتونة 30 بيضة",
-   "price": 4.28,
+   "price": 4.07,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4436405"
+   "url": "https://www.almasryalyoum.com/news/details/4439309"
   },
   "fava": {
    "conflict": null,
-   "date": "2026-12-13",
+   "date": "2026-12-16",
    "label": "فول معبأ",
-   "price": 53.82,
+   "price": 63.03,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4436405"
+   "url": "https://www.almasryalyoum.com/news/details/4439309"
   },
   "flour": {
    "conflict": null,
-   "date": "2026-12-13",
+   "date": "2026-12-16",
    "label": "دقيق معبأ",
-   "price": 27.81,
+   "price": 28.12,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4436405"
+   "url": "https://www.almasryalyoum.com/news/details/4439309"
   },
   "oil": {
    "conflict": null,
-   "date": "2026-12-13",
+   "date": "2026-12-16",
    "label": "زيت عباد الشمس (أصناف متنوعة)",
-   "price": 83.0,
+   "price": 111.92,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4436405"
+   "url": "https://www.almasryalyoum.com/news/details/4439309"
   },
   "pasta": {
    "conflict": null,
-   "date": "2026-12-13",
+   "date": "2026-12-16",
    "label": "مكرونة سائبة",
-   "price": 26.83,
+   "price": 28.42,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4436405"
+   "url": "https://www.almasryalyoum.com/news/details/4439309"
   },
   "rice": {
    "conflict": null,
-   "date": "2026-12-13",
+   "date": "2026-12-16",
    "label": "أرز معبأ",
-   "price": 34.42,
+   "price": 34.94,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4436405"
+   "url": "https://www.almasryalyoum.com/news/details/4439309"
   },
   "sugar": {
    "conflict": null,
-   "date": "2026-12-13",
+   "date": "2026-12-16",
    "label": "سكر معبأ",
-   "price": 33.74,
+   "price": 35.12,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4436405"
+   "url": "https://www.almasryalyoum.com/news/details/4439309"
   }
  },
  "schema": 1,
