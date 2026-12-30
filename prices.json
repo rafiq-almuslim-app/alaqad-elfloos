@@ -1,71 +1,71 @@
 {
  "estimates": {
-  "week": "2026-12-28"
+  "week": "2026-12-30"
  },
- "generated": "2026-12-28T21:41:40Z",
+ "generated": "2026-12-30T12:49:44Z",
  "official": {
   "egg": {
    "conflict": null,
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "label": "بيض، كرتونة 30 بيضة",
    "price": 4.18,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4450306"
+   "url": "https://www.almasryalyoum.com/news/details/4452333"
   },
   "fava": {
    "conflict": null,
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "label": "فول معبأ",
    "price": 63.46,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4450306"
+   "url": "https://www.almasryalyoum.com/news/details/4452333"
   },
   "flour": {
    "conflict": null,
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "label": "دقيق معبأ",
    "price": 28.45,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4450306"
+   "url": "https://www.almasryalyoum.com/news/details/4452333"
   },
   "oil": {
    "conflict": null,
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "label": "زيت عباد الشمس (أصناف متنوعة)",
    "price": 112.37,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4450306"
+   "url": "https://www.almasryalyoum.com/news/details/4452333"
   },
   "pasta": {
    "conflict": null,
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "label": "مكرونة سائبة",
    "price": 28.4,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4450306"
+   "url": "https://www.almasryalyoum.com/news/details/4452333"
   },
   "rice": {
    "conflict": null,
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "label": "أرز معبأ",
    "price": 35.12,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4450306"
+   "url": "https://www.almasryalyoum.com/news/details/4452333"
   },
   "sugar": {
    "conflict": null,
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "label": "سكر معبأ",
-   "price": 34.28,
+   "price": 34.3,
    "relay": "المصري اليوم",
    "status": "single_source",
-   "url": "https://www.almasryalyoum.com/news/details/4450306"
+   "url": "https://www.almasryalyoum.com/news/details/4452333"
   }
  },
  "schema": 1,
